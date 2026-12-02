@@ -8,7 +8,7 @@ date: 2026-12-01
 image: /images/hero.jpg
 themes: []
 ---
-Honduras heeft geen treinen en weinig overzichtelijke dienstregelingen, maar met bussen en ferry's kom je overal. Alle routes lopen via een paar knooppunten: San Pedro Sula (SPS) voor de bus, La Ceiba voor de ferry naar de Bay Islands en La Entrada voor Copán. Hieronder per plek de belangrijkste routes, met reistijd en een prijsindicatie. Bedragen zijn afgerond en verschillen per bron en per dag, dus gebruik ze als richtlijn.
+Honduras heeft geen treinen en weinig overzichtelijke dienstregelingen, maar met bussen en ferry's kom je overal. Alle routes lopen via een paar knooppunten: San Pedro Sula (SPS) voor de bus, La Ceiba voor de ferry naar de Bay Islands en La Entrada voor Copán. Hieronder per plek de belangrijkste routes, met reistijd en een prijsindicatie.
 
 <details> <summary>Van San Pedro Sula (SPS)</summary>
 
@@ -20,14 +20,15 @@ Optie 3 (zelf combineren): lokale bus richting La Entrada, daar overstappen op e
 
 La Ceiba (en Utila of Roatán) – 3,5 uur+
 
-Stap 1: SPS → La Ceiba, Hedman Alas ongeveer 3 uur, ruwweg $15–25 (een lokale bus is minder duur en duurt ongeveer 4 uur, met een stop in Tela)
-Stap 2: La Ceiba, taxi naar de veerhaven (Muelle de Cabotaje), ruwweg $5–6
+Stap 1: SPS → La Ceiba, Hedman Alas ongeveer 3 uur, ruwweg $15–25 (een lokale bus is minder duur en duurt ongeveer 4 uur voor $7, met een stop in Tela)
+Stap 2: La Ceiba, taxi naar de veerhaven (Muelle de Cabotaje), ruwweg $4–5
 Stap 3: La Ceiba → Utila, ferry (ongeveer 1 uur), ruwweg $30–35
 Of stap 3: La Ceiba → Roatán, ferry (ongeveer 1 tot 1,5 uur), ruwweg $30–50
 
 Lake Yojoa – 1,5 tot 2 uur
 
 Stap 1: SPS (Terminal Metropolitana) → Lake Yojoa, lokale bus richting Pito Solo of Peña Blanca, ruwweg $3
+
 </details> <details> <summary>Van Copán Ruinas</summary>
 
 San Pedro Sula – 3 tot 5 uur
@@ -47,6 +48,7 @@ Lake Yojoa – 5 tot 7 uur (via SPS)
 
 Stap 1: Copán → SPS, bus
 Stap 2: SPS → Lake Yojoa, lokale bus, ruwweg $3
+
 </details> <details> <summary>Van Utila</summary>
 
 La Ceiba – 1 uur
@@ -55,7 +57,7 @@ Stap 1: Utila → La Ceiba, ferry (ongeveer 1 uur), ruwweg $30–35. Er zijn doo
 
 Roatán – 1 uur
 
-Stap 1: Utila → Roatán, ferry (Utila Dream Ferry, ongeveer 1 uur), ruwweg $25–35. Dagelijks vertrek rond 10:20 uur volgens een bron. Check de actuele dienstregeling.
+Stap 1: Utila → Roatán, ferry (Utila Dream Ferry, ongeveer 1 uur), ruwweg $25–35. Dagelijks vertrek rond 10:20 uur. Check de actuele dienstregeling.
 
 San Pedro Sula – 5 tot 6 uur (via La Ceiba)
 
@@ -66,6 +68,7 @@ Copán Ruinas of Lake Yojoa – via SPS
 
 Stap 1: Utila → La Ceiba → SPS (zie hierboven)
 Stap 2: SPS → Copán (Hedman Alas of Casasola) of SPS → Lake Yojoa (lokale bus)
+
 </details> <details> <summary>Van Roatán</summary>
 
 Utila – 1 uur
@@ -81,6 +84,7 @@ San Pedro Sula – 5 uur+ (via La Ceiba)
 Stap 1: Roatán → La Ceiba, ferry
 Stap 2: La Ceiba → SPS, Hedman Alas, ruwweg $15–25
 Alternatief: een korte binnenlandse vlucht vanaf Roatán, meestal duurder maar sneller
+
 </details> <details> <summary>Van Lake Yojoa</summary>
 
 San Pedro Sula – 1,5 tot 2 uur
@@ -97,7 +101,8 @@ La Ceiba (en Utila of Roatán) – 5 uur+ (via SPS)
 Stap 1: Lake Yojoa → SPS, lokale bus
 Stap 2: SPS → La Ceiba, Hedman Alas, ruwweg $15–25
 Stap 3: La Ceiba → Utila of Roatán, ferry
-Alternatief: een toeristenshuttle van La Ceiba naar Lake Yojoa, ruwweg $45 (verouderde prijs, check bij je hostel)
+Alternatief: een toeristenshuttle van La Ceiba naar Lake Yojoa, ruwweg $45
+
 </details> <details> <summary>Aankomst uit Guatemala</summary>
 
 Antigua → Copán Ruinas – 5 tot 7 uur
@@ -138,18 +143,18 @@ Nicaragua → El Salvador – 12 tot 14 uur
 Stap 1: Managua → San Salvador, Tica Bus (middernacht of ochtend), $55, via El Guasaule en El Amatillo. Je rijdt dus dwars door Honduras, dus check vooraf de inreisvoorwaarden.
 </details>
 
-FAQ
+## FAQ
 
-Hoe betaal ik? Bij lokale bussen (de beroemde "chicken buses") betaal je de conducteur in de bus, vaak nadat je bent ingestapt. Zorg voor kleine briefjes en wat muntgeld. Bij Hedman Alas, Tica Bus en de ferry's koop je een ticket vooraf, op het busstation of online. De havenbelasting voor de ferry's betaal je meestal contant.
+**Hoe betaal ik?** Bij lokale bussen (de beroemde "chicken buses") betaal je de conducteur in de bus, vaak nadat je bent ingestapt. Zorg voor kleine briefjes en wat muntgeld. Bij Hedman Alas, Tica Bus en de ferry's koop je een ticket vooraf, op het busstation of online. De havenbelasting voor de ferry's betaal je meestal contant.
 
-Hoe weet ik waar de bus naartoe gaat? De bestemming staat op de voorruit of wordt door de conducteur geroepen. Vraag voor de zekerheid altijd na bij de chauffeur of conducteur.
+**Hoe weet ik waar de bus naartoe gaat?** De bestemming staat op de voorruit of wordt door de conducteur geroepen. Vraag voor de zekerheid altijd na bij de chauffeur of conducteur.
 
-Heb ik een kaartje nodig? Voor de comfortabele bussen (Hedman Alas, Tica Bus) en de ferry's wel. Voor lokale bussen betaal je in de bus.
+**Heb ik een kaartje nodig?** Voor de comfortabele bussen (Hedman Alas, Tica Bus) en de ferry's wel. Voor lokale bussen betaal je in de bus.
 
-Hoe stopt de bus? Meestal roep je naar de conducteur of geef je een teken. Laat de conducteur je weten waar je moet uitstappen.
+**Hoe stopt de bus?** Meestal roep je naar de conducteur of geef je een teken. Laat de conducteur je weten waar je moet uitstappen.
 
-Zijn shuttles beschikbaar? Ja, vooral naar Copán, vanuit Antigua en El Tunco, en naar Lake Yojoa. Houd rekening met flink hogere bedragen dan met het lokale vervoer. Vraag bij je hostel naar de mogelijkheden.
+**Zijn shuttles beschikbaar?** Ja, vooral naar Copán, vanuit Antigua en El Tunco, en naar Lake Yojoa. Houd rekening met flink hogere bedragen dan met het lokale vervoer. Vraag bij je hostel naar de mogelijkheden.
 
-Is het veilig? Houd je tas op schoot of tussen je voeten, nooit in het bagagerek of op de vloer, en reis zoveel mogelijk overdag.
+**Is het veilig?** Houd je tas op schoot of tussen je voeten, nooit in het bagagerek of op de vloer, en reis zoveel mogelijk overdag.
 
-Wat als ik de ferry mis? Er zijn maar twee afvaarten per dag vanuit La Ceiba, dus plan een extra nacht in La Ceiba of Utila als je een strakke planning hebt, en boek rond feestdagen tickets vooraf.
+**Wat als ik de ferry mis?** Er zijn maar twee afvaarten per dag vanuit La Ceiba, dus plan een extra nacht in La Ceiba of Utila als je een strakke planning hebt, en boek rond feestdagen tickets vooraf.
