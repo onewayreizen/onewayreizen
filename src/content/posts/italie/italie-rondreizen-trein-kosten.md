@@ -1,12 +1,12 @@
 ---
-title: "Wat kost rondreizen door Italië met de trein? (met echte voorbeelden)"
+title: "Wat kost rondreizen door Italië met de trein?"
 region: Europa
 country: Italië
 destination: 
-description: "Wat kost rondreizen door Italië met de trein? Echte voorbeelden van ticketprijzen voor regionale treinen, hogesnelheid en nachttreinen, plus slimme bespaartips."
+description: "Wat kost rondreizen door Italië met de trein? Voorbeelden van ticketprijzen voor regionale treinen, hogesnelheid en nachttreinen, plus slimme bespaartips."
 date: 2026-12-24
 image: /images/hero.jpg
-themes: [Kosten, Reisvoorbereiding]
+themes: [Kosten]
 featured: false
 ---
 
@@ -42,8 +42,6 @@ Ga je van het vasteland richting het zuiden of Sicilië, dan bepaalt je comfortn
 
 ## Zo houd je het betaalbaar
 
-1. **Vergelijk beide apps op dezelfde dag:** Check Trenitalia en Italo naast elkaar voor hoofdroutes in plaats van blind op één merk te klikken.
+1. **Vergelijk beide apps op dezelfde dag:** Check Trenitalia en Italo naast elkaar voor hoofdroutes in plaats van blind op één maatschappij te klikken.
 2. **Boek snelle treinen vroeg, regionale flexibel:** Zet je geld in op vooruitboeken waar dynamische prijzen gelden.
 3. **Reken in totaalplaatjes:** Vergelijk een lange treinrit (zeker met overnachting) altijd even met de reistijd en prijs van een bus of een vroege verbinding.
-
-*(Vul hier nog 1–2 korte zinnen in over wat jou in Italië het meest opviel aan de prijzen: bijvoorbeeld of een traject op de dag zelf onverwacht duur was, of waar je juist een meevaller had.)*
