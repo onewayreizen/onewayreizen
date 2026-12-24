@@ -6,11 +6,11 @@ destination: San Marino
 description: "Alles voor een dagje San Marino vanaf Rimini met het openbaar vervoer: de shuttlebus (prijzen & tijden), wat je in 1 dag kunt zien, de paspoortstempel en praktische tips."
 date: 2026-12-24
 image: /images/hero.jpg
-themes: [Reisgidsen, Reisvoorbereiding]
+themes: [Reisgidsen,]
 featured: false
 ---
 
-San Marino is een van de kleinste landen ter wereld en ligt als een ministaatje boven op een berg (Monte Titano), midden in Italië. Vanaf de kustplaats Rimini ben je er in een uurtje met de bus — zonder dat je een huurauto nodig hebt. Ideaal dus als makkelijke en verrassende dagtrip.
+San Marino is een van de kleinste landen ter wereld en ligt als een ministaatje boven op een berg (Monte Titano), midden in Italië. Vanaf de kustplaats Rimini ben je er in een uurtje met de bus zonder dat je een huurauto nodig hebt. Ideaal dus als makkelijke en verrassende dagtrip.
 
 In deze gids vind je precies hoe je er komt met het openbaar vervoer, wat het kost en hoe je je dag in San Marino slim indeelt.
 
@@ -37,7 +37,7 @@ San Marino is compact en je kunt alle hoogtepunten in het historische centrum pr
 ## Wat te doen in San Marino in één dag
 
 ### 1. De drie torens van Monte Titano (Guaita, Cesta & Montale)
-De absolute blikvangers van San Marino zijn de drie middeleeuwse torens die hoog op de bergkam staan. Ze zijn met elkaar verbonden via een mooi wandelpad (*Passo delle Streghe* – het Heksenpad) met fenomenaal uitzicht over het Italiaanse heuvelland en bij helder weer zelfs de Adriatische Zee.
+De absolute blikvangers van San Marino zijn de drie middeleeuwse torens die hoog op de bergkam staan. Ze zijn met elkaar verbonden via een mooi wandelpad (*Passo delle Streghe*,het Heksenpad) met fenomenaal uitzicht over het Italiaanse heuvelland en bij helder weer zelfs de Adriatische Zee.
 
 * **Guaita (de eerste toren):** De oudste en bekendste toren, die je ook binnen kunt bezoeken.
 * **Cesta (de tweede toren):** Gelegen op het hoogste punt, met een museum voor oude wapens.
@@ -56,7 +56,7 @@ Omdat San Marino binnen het Schengengebied ligt, is er geen grenscontrole en kri
 *Let op de openingstijden:* Maandag t/m vrijdag meestal 09:00 – 18:00 uur; in het weekend vaak met een korte lunchpauze tussen 13:00 en 13:30 uur.
 
 ### 5. Struinen door de smalle straatjes
-San Marino is een belastingparadijs, wat je merkt aan de vele winkeltjes met parfum, leer, souvenirs en sterke drank. Zelfs als je niets wilt kopen, is het leuk om gewoon even door de steile, stenen straatjes weg van de hoofdstraat te dwalen — daar is het verrassend rustig.
+San Marino is een belastingparadijs, wat je merkt aan de vele winkeltjes met parfum, leer, souvenirs en sterke drank. Zelfs als je niets wilt kopen, is het leuk om gewoon even door de steile, stenen straatjes weg van de hoofdstraat te dwalen, daar is het verrassend rustig.
 
 ## Praktische tips voor je dagtrip
 
@@ -64,6 +64,3 @@ San Marino is een belastingparadijs, wat je merkt aan de vele winkeltjes met par
 * **Draag goede schoenen.** De straatjes en het pad naar de torens zijn steil en bestaan grotendeels uit gladde stenen en trappen.
 * **Eten & drinken:** Langs de drukste straatjes zitten typische toeristische tentjes. Loop een straatje omlaag of zijwaarts voor een rustiger terras (en check altijd even de prijzen op de kaart).
 * **Geld:** Je betaalt in San Marino gewoon met de euro, net als in Italië.
-* **Geen paspoortcontrole, wél handig:** Voor de stempel heb je uiteraard je paspoort nodig (op een ID-kaart mag geen stempel).
-
-*(Vul hier eventueel nog 1–2 eigen zinnen in: bijvoorbeeld of jij de paspoortstempel hebt gehaald, hoe het weer was op de berg, of wat je van San Marino vond in vergelijking met Rimini.)*
