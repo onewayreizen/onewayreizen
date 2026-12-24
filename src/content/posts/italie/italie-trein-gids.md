@@ -3,7 +3,7 @@ title: "Reizen door Italië met de trein: de ultieme gids"
 region: Europa
 country: Italië
 destination: 
-description: Treinreizen door Italië.
+description: "Alles over reizen door Italië met de trein: Trenitalia vs. Italo, wanneer je moet boeken, hoe regionale treinen en afstempelen werken en praktische tips."
 date: 2026-12-24
 image: /images/hero.jpg
 themes: []
