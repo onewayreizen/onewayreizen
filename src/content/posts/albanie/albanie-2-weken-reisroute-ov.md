@@ -6,7 +6,7 @@ destination:
 description: "Complete route voor 2 weken Albanië met het openbaar vervoer: van Shkodër en Berat tot Gjirokastër en de Albanese Rivièra, inclusief handige eindopties."
 date: 2026-12-24
 image: /images/hero.jpg
-themes: [Reisgidsen, Reisvoorbereiding]
+themes: [Reisgidsen]
 featured: false
 ---
 
@@ -42,7 +42,7 @@ Vanaf het grote regionale busstation in Tirana (*Terminali i Autobusave të Jugu
 
 ## Dag 5 – 6: Berat
 
-Reis via Tirana door naar Berat — de "stad van duizend ramen" (ongeveer 2 tot 2,5 uur vanaf Tirana). Deze stad staat op de UNESCO-werelderfgoedlijst en is dankzij de witte Ottomaanse huisjes die tegen de bergwand zijn gebouwd een van de mooiste plekken van Albanië.
+Reis via Tirana door naar Berat, de "stad van duizend ramen" (ongeveer 2 tot 2,5 uur vanaf Tirana). Deze stad staat op de UNESCO-werelderfgoedlijst en is dankzij de witte Ottomaanse huisjes die tegen de bergwand zijn gebouwd een van de mooiste plekken van Albanië.
 
 **Wat te doen:** Loop door de oude wijken Mangalem en Gorica, steek de historische brug over en klim naar het kasteel boven op de heuvel (waar nog steeds mensen wonen). In een middag en een ochtend heb je de hoogtepunten op je gemak gezien.
 
@@ -54,7 +54,7 @@ Vanuit Berat rijden er bussen richting Gjirokastër in het zuiden (reken op een 
 
 ## Dag 9 – 11: Himarë (Albanese Rivièra)
 
-Tijd voor de kust! Vanuit Gjirokastër reis je met de bus richting Himarë aan de Ionische Zee (meestal via Sarandë of een rechtstreekse zomerlijn — reken op zo’n 3 tot 4 uur).
+Tijd voor de kust! Vanuit Gjirokastër reis je met de bus richting Himarë aan de Ionische Zee (meestal via Sarandë of een rechtstreekse zomerlijn, reken op zo’n 3 tot 4 uur).
 
 Himarë is een stuk relaxter en minder volgebouwd dan het zuidelijkere Sarandë en Ksamil. Het is een heerlijke uitvalsbasis om een paar dagen bij te komen, te zwemmen en langs het water te wandelen.
 
