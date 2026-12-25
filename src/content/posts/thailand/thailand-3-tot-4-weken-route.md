@@ -80,5 +80,5 @@ Koh Lipe is klein genoeg om helemaal lopend te doen en heeft helderblauw water, 
 ## Praktische tips voor deze route
 
 * **Let op het seizoen:** De Andamanzee aan de westkust van Thailand is op zijn best tussen november en april. In de Nederlandse zomer is het hier regenseizoen, waardoor sommige boten naar Koh Lipe niet varen en de zee ruwer kan zijn.
-* **Vervoer boeken:** Binnenlandse bussen, minivans en ferry's regel je heel makkelijk ter plekke via je accommodatie of online via **12Go Asia**.
+* **Vervoer boeken:** Binnenlandse bussen, minivans en ferry's regel je heel makkelijk ter plekke via je accommodatie of online via [**12Go Asia**](https://12go.asia/en).
 * **Reis licht:** Omdat je tijdens de laatste twee weken regelmatig op en af boten en stranden stapt, is een backpack veel fijner en praktischer dan een grote rolkoffer.
