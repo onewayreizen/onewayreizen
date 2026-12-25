@@ -2,7 +2,7 @@
 title: "Cinque Terre & Ligurië per trein: hoe ontwijk je de drukte en werkt de treinkaart?"
 region: Europa
 country: Italië
-destination: Ligurië
+destination: Cinque Terre
 description: "Alles over reizen naar Cinque Terre en Ligurië met de trein: de Cinque Terre Treno MS Card in 2026 (prijzen & zones), wanneer losse tickets goedkoper zijn en slimme tips om de drukte te ontwijken."
 date: 2026-12-25
 image: /images/hero.jpg
@@ -10,7 +10,7 @@ themes: []
 featured: false
 ---
 
-De vijf gekleurde dorpjes van Cinque Terre (Riomaggiore, Manarola, Corniglia, Vernazza en Monterosso) zijn een van de populairste plekken in Italië. En precies daarom kan het er op een zonnige middag flink dringen zijn, zowel op de smalle straatjes als op het perron.
+De vijf gekleurde dorpjes van Cinque Terre, Riomaggiore, Manarola, Corniglia, Vernazza en Monterosso, zijn één van de populairste plekken in Italië. En precies daarom kan het er op een zonnige middag flink dringen zijn, zowel op de smalle straatjes als op het perron.
 
 Toch is de trein veruit de slimste manier om Cinque Terre en de rest van de Ligurische kust te bezoeken. Met de auto kom je de dorpjes niet eens in, en de regionale spoorlijn (*Cinque Terre Express*) tussen La Spezia en Levanto rijdt continu en brengt je in een paar minuten van het ene dorp naar het andere. In deze gids leg ik uit hoe de speciale treinkaart werkt, wat het kost en hoe je de grootste drukte ontwijkt.
 
@@ -30,9 +30,9 @@ In het seizoen (van half maart tot begin november) hangt de prijs af van hoe dru
 * **Zone B (geel, gemiddeld drukke dagen):** € 29,50 voor 1 dag
 * **Zone C (rood, piekdagen zoals weekenden in juli en augustus, en feestdagen):** € 35,00 voor 1 dag
 
-Reis je in de winter of het late najaar (vanaf begin november tot half maart)? Dan geldt er een vast laagseizoentarief van € 17,30 voor een 1-daagse Treno MS Card.
+Reis je in de winter of het late najaar, vanaf begin november tot half maart? Dan geldt er een vast laagseizoentarief van € 17,30 voor een 1-daagse Treno MS Card.
 
-*(Wil je helemaal niet met de trein, maar alleen wandelen? Dan is de goedkopere Trekking Card er vanaf € 10,00 op standaarddagen en € 15,00 op piekdagen.)*
+*Wil je helemaal niet met de trein, maar alleen wandelen? Dan is de goedkopere Trekking Card er vanaf € 10,00 op standaarddagen en € 15,00 op piekdagen.*
 
 ## Is de treinkaart het waard of zijn losse tickets goedkoper?
 
@@ -72,4 +72,4 @@ Heb je de vijf bekendste dorpen gezien? De trein langs de Ligurische kust rijdt 
 
 * **Check de perrons en vertrektijden in de Trenitalia-app.** In het hoogseizoen kan het dringen zijn op de smalle perrons van de Cinque Terre. Loop door naar het einde of het begin van het perron; in het midden is het altijd het drukst bij de deuren.
 * **Let op het type trein.** De Cinque Terre Treno MS Card is alleen geldig op regionale treinen, niet op snelle Intercity-treinen die soms ook in Monterosso of La Spezia stoppen.
-* **Meer over treinen in Italië:** Twijfel je nog over overstappen, apps of hoe papieren kaartjes afstempelen werkt in de rest van het land? Lees dan mijn [ultieme gids over reizen door Italië met de trein](#).
+* **Meer over treinen in Italië:** Twijfel je nog over overstappen, apps of hoe papieren kaartjes afstempelen werkt in de rest van het land? Lees dan mijn [**ultieme gids over reizen door Italië met de trein**](/bestemmingen/europa/italie/italie-trein-gids/).
