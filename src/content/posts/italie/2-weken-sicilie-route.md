@@ -64,7 +64,7 @@ De laatste etappe gaat met de trein verder naar het zuiden, naar **Syracuse** (*
 **Dagtrip Noto:** Vanaf Syracuse pak je in ongeveer 40 tot 50 minuten de regionale trein (of bus) naar **Noto**, hét barokstadje van Sicilië. De stad is compact en in een halve dag loop je langs de prachtige, honingkleurige kerken en paleizen.
 
 ## Bonus dagen
-Heb je nog tijd over en wil je nog iets unieks? Neem dan de boot naar Malta voor een paar dagen! [**Hier lees je meer over die ervaring]()
+Heb je nog tijd over en wil je nog iets unieks? Neem dan de boot naar Malta voor een paar dagen! [**Hier lees je meer over die ervaring**]()
 
 ## Praktische tips voor Sicilië met het OV
 
