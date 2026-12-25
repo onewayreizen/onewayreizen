@@ -30,13 +30,19 @@ Vlak bij Budva ligt Sveti Stefan, een voormalig vissersdorpje op een klein schie
 
 Dieper het binnenland in ligt Durmitor National Park, eveneens UNESCO-werelderfgoed, met ruige bergtoppen en een aantal prachtige gletsjermeren, waarvan het Zwarte Meer (Crno Jezero) het bekendste is. Dit is het gebied voor wandelaars: talloze bewegwijzerde routes van verschillende niveaus, met Žabljak als de bekendste uitvalsbasis.
 
+## Podgorica
+
+Veel reizigers slaan de hoofdstad Podgorica over, en eerlijk gezegd snap ik wel waarom. Zelf dacht ik dat ik me er prima een dagje kon vermaken voordat ik verder reisde, maar voor toeristen valt er in de stad zelf gewoon niet zo veel te beleven. Podgorica is vooral een moderne, functionele stad waar het dagelijks leven draait, zonder een groot oud centrum of echte blikvangers zoals aan de kust.
+
+Het is zeker geen onaardige plek en je kunt er prima even koffie drinken of lunchen terwijl je op een bus of vlucht wacht. Toch zou ik er geen volle dag van je route aan opofferen. Kom je aan op het vliegveld van Podgorica, pak dan het liefst direct de bus door richting de kust. Die tijd besteed je veel beter op een andere plek.
+
 ## Praktische informatie
 
 **Valuta:** Montenegro gebruikt de euro als officiële munt, ondanks dat het land geen lid is van de Europese Unie. Dit maakt budgetteren voor Europese reizigers een stuk simpeler.
 
 **Visum:** voor burgers van de EU, VK, VS en een aantal andere landen geldt een visumvrije periode van maximaal 90 dagen.
 
-**Hoe kom je er?** De luchthaven van Tivat ligt direct aan de Baai van Kotor en is daarmee ideaal als je vooral de kust wilt bezoeken. De luchthaven van Podgorica (de hoofdstad) ligt wat centraler in het land. Er rijdt ook een treinverbinding vanuit Servië (via Podgorica naar Bar), en het land is aangesloten op de Eurail-pas.
+**Hoe kom je er?** De luchthaven van Tivat ligt direct aan de Baai van Kotor en is daarmee ideaal als je vooral de kust wilt bezoeken. De luchthaven van Podgorica (de hoofdstad) ligt wat centraler in het land. Er rijdt ook een treinverbinding vanuit Servië (via Podgorica naar Bar), en het land is aangesloten op de Eurail-pas. Daarnaast kun je vanuit buurlanden met de bus naar verschillende bestemmingen.
 
 **Vervoer in het land:** een huurauto is verreweg de beste manier om Montenegro te verkennen, gezien de grote afstanden in de bergen en de beperkte dekking van het openbaar vervoer in de meer afgelegen gebieden. De meeste dorpen/steden aan de kust hebben wel een goede busverbinding.
 
