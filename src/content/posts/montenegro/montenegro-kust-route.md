@@ -32,7 +32,7 @@ Kotor is voor de meeste reizigers het absolute hoogtepunt van de Montenegrijnse 
 * **Struinen door de oude stad:** In een halve dag heb je de smalle straatjes en pleinen op je gemak gezien. Buiten het hoogseizoen, vroeg op de dag of juist na 17:00 uur is de sfeer hier het fijnst.
 * **Wandelen langs het water:** Loop vanuit de oude stad langs de boulevard richting Dobrota. Je loopt zo weg van de drukte en hebt de hele tijd uitzicht over het water en de bergen.
 
-**OV-tip:** Het busstation van Kotor ligt op ongeveer 10 minuten lopen van de oude stad. Het is overzichtelijk en makkelijk aan te lopen met een backpack of koffer.
+**OV-tip:** Het busstation van Kotor ligt op ongeveer 10 minuten lopen van de oude stad. Het is overzichtelijk en makkelijk te lopen met een backpack of koffer.
 
 ## Dag 3: Perast als dagtrip vanuit Kotor
 
