@@ -49,7 +49,7 @@ Vanuit Cefalù pak je de trein langs de kust naar **Milazzo** (ongeveer 2 tot 2,
 
 Met drie dagen heb je een fijne smaak te pakken van de archipel: gebruik **Lipari** als praktische uitvalsbasis en combineer dat met een bezoek of overnachting op **Stromboli**, **Salina** of **Panarea**. 
 
-Meer weten over welk eiland bij jou past, exacte boottijden en of een 1-daagse eilandhop haalbaar is? Lees dan ook de post over [**de Eolische eilanden**](bestemmingen/europa/italie/eolische-eilanden/).)
+Meer weten over welk eiland bij jou past, exacte boottijden en of een 1-daagse eilandhop haalbaar is? Lees dan ook de post over [**de Eolische eilanden**](/bestemmingen/europa/italie/eolische-eilanden/).
 
 ## Dag 10 – 11: Taormina
 
