@@ -3,7 +3,7 @@ title: "Shinkansen & JR Pass: loont het nog, of zijn losse tickets goedkoper?"
 region: Azië
 country: Japan
 destination: 
-description: "Is de Japan Rail Pass in 2026 nog de moeite waard? Eerlijke vergelijking tussen de JR Pass en losse Shinkansen tickets met echte rekenvoorbeelden en slimme tips."
+description: "Is de Japan Rail Pass in 2027 nog de moeite waard? Eerlijke vergelijking tussen de JR Pass en losse Shinkansen tickets met echte rekenvoorbeelden en slimme tips."
 date: 2026-12-25
 image: /images/hero.jpg
 themes: []
@@ -65,4 +65,4 @@ Losse kaartjes kopen in Japan is heel eenvoudig en je hoeft niet maanden van tev
 
 Voor de meeste reizigers die de klassieke route langs Tokio, Kyoto, Osaka en Hiroshima doen, zijn **losse tickets bijna altijd goedkoper**. Je hebt bovendien meer vrijheid, want met losse kaartjes mag je ook gewoon met de snelste Nozomi-treinen mee zonder extra toeslag te betalen.
 
-Twijfel je toch over jouw exacte route? Gooi al je treintrajecten dan even in een online JR Pass calculator. Binnen een minuut zie je zwart op wit of je goedkoper uit bent met losse tickets, een regionale pas of toch de landelijke JR Pass.
+Twijfel je toch over jouw exacte route? Gooi al je treintrajecten dan even in een online JR Pass calculator. Binnen een minuut zie je of je goedkoper uit bent met losse tickets, een regionale pas of toch de landelijke JR Pass.
