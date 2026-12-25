@@ -29,7 +29,7 @@ Alles bij elkaar kom je voor een hele maand rondreizen in Vietnam als backpacker
 ## Kosten uitgesplitst per categorie
 
 ### 1. Accommodatie
-Slapen in Vietnam is spotgoedkoop en de kwaliteit ligt verrassend hoog.
+Slapen in Vietnam is goed betaalbaar en de kwaliteit ligt verrassend hoog.
 
 * **Hostel bed:** Voor een bed in een slaapzaal betaal je meestal tussen de € 4 en € 9 per nacht. Vaak zit daar zelfs een simpel ontbijt bij inbegrepen.
 * **Eenvoudige privékamer:** Wil je een eigen kamer met airco en eigen badkamer? In veel steden en dorpen vind je dat al tussen de € 12 en € 25 per nacht. In grote steden zoals Ho Chi Minhstad en Hanoi en op populaire plekken zoals Hoi An ligt de prijs iets hoger dan in minder toeristische dorpen.
@@ -41,17 +41,17 @@ Eten is in Vietnam niet alleen heerlijk, maar ook de plek waar je het meeste gel
 
 * **Streetfood en lokale tentjes:** Voor een kom pho, banh mi of een bord rijst met kip betaal je tussen de € 1,50 en € 3. Een Vietnamese ijskoffie scoor je al voor € 1 tot € 1,50 op straat.
 * **Westerse restaurants en koffietentjes:** Heb je even zin in een burger, pizza of een moderne brunchplek? Dan betaal je al snel tussen de € 6 en € 12 per maaltijd.
-* **Water en drinken:** Kraanwater kun je niet drinken, dus je koopt flessen of vult je eigen fles bij in je hostel. Flessen water en frisdrank kosten in de supermarkt maar een paar dubbeltjes.
+* **Water en drinken:** Kraanwater kun je niet drinken, dus je koopt flessen of vult je eigen fles bij in je hostel. Flessen water en frisdrank kosten in de supermarkt minder dan €0,50.
 
 **Budget voor 1 maand:** Ongeveer € 250 tot € 450.
 
 ### 3. Vervoer
-Vietnam is een langgerekt land, dus je legt flinke afstanden af tussen het noorden en het zuiden. Gelukkig is het openbaar vervoer goedkoop.
+Vietnam is een langgerekt land, dus je legt flinke afstanden af tussen het noorden en het zuiden. Gelukkig is het openbaar vervoer prima te doen.
 
-* **Slaapbussen:** De goedkoopste manier om grote afstanden te overbruggen. Voor een lange rit betaal je meestal tussen de € 10 en € 25, en je bespaart er meteen een overnachting mee.
+* **Slaapbussen:** De meest budget manier om grote afstanden te overbruggen. Voor een lange rit betaal je meestal tussen de € 10 en € 25, en je bespaart er meteen een overnachting mee.
 * **Treinen:** De Reunification Express langs de kust is iets duurder dan de bus, maar vaak wel comfortabeler. Reken voor een nachttrein met een bed op € 20 tot € 40 per traject.
 * **Binnenlandse vluchten:** Wil je snel van Hanoi naar Da Nang of van Da Nang naar Ho Chi Minhstad vliegen? Met prijsvechters zoals VietJet Air vlieg je vaak al voor € 30 tot € 60 enkele reis, afhankelijk van je bagage.
-* **Lokaal vervoer in de stad:** Met de Grab app bestel je spotgoedkoop een motortaxi of gewone taxi. Korte ritjes in de stad kosten vaak niet meer dan € 1 tot € 3.
+* **Lokaal vervoer in de stad:** Met de Grab app bestel je een motortaxi of gewone taxi. Korte ritjes in de stad kosten vaak niet meer dan € 1 tot € 3.
 
 **Budget voor 1 maand:** Ongeveer € 120 tot € 300.
 
@@ -63,6 +63,8 @@ Hier zit het grootste verschil tussen mensen die € 900 uitgeven en mensen die 
 * **Losse entrees en dagtrips:** Voor tempels, musea, grotten in Phong Nha of een bezoek aan de Cu Chi tunnels betaal je meestal maar € 2 tot € 15 per keer.
 
 **Budget voor 1 maand:** Ongeveer € 300 tot € 550.
+
+*Wil je flink besparen en de kosten laag houden? Dan zijn de activiteiten de manier om dat te doen en komt je maand gemiddelde een stuk lager uit.*
 
 ### 5. Visum, simkaart en overige kosten
 Vergeet de kleine vaste kosten niet mee te rekenen voor je vertrek.
