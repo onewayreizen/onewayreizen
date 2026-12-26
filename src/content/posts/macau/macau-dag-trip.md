@@ -1,12 +1,12 @@
 ---
 title: "Dagtrip naar Macau vanaf Hongkong: route, vervoer en eerlijke tips"
 region: Azië
-country: China
-destination: Macau
+country: Macau
+destination: 
 description: "Complete gids voor een dagtrip van Hongkong naar Macau: hoe je reist met de ferry of de HZMB brugbus, wat je op één dag ziet en waar je op let bij de grens."
 date: 2026-12-26
 image: /images/hero.jpg
-themes: [Reisgidsen, Reisvoorbereiding]
+themes: []
 featured: false
 ---
 
