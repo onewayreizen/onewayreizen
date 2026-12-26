@@ -1,5 +1,5 @@
 ---
-title: DAg trip Macau vanaf Hong Kong
+title: Dag trip Macau vanaf Hong Kong
 region: Azië
 country: Macau
 destination: 
