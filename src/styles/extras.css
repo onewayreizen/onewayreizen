@@ -318,7 +318,7 @@ body { overflow-x: clip; }
 .carousel { position: relative; }
 .carousel__track {
   display: flex;
-  gap: 1.25rem;
+  gap: 0.65rem;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
   scroll-padding-left: 0;
@@ -330,7 +330,7 @@ body { overflow-x: clip; }
 .carousel__track::-webkit-scrollbar { display: none; }
 .carousel__item {
   flex: 0 0 auto;
-  width: min(300px, 46vw);
+  width: min(315px, 46vw);
   scroll-snap-align: start;
 }
 @media (max-width: 640px) {
@@ -388,11 +388,11 @@ body { overflow-x: clip; }
 
 .split {
   display: grid;
-  grid-template-columns: minmax(220px, 320px) 1fr;
+  grid-template-columns: minmax(260px, 440px) 1fr;
   gap: clamp(2.5rem, 6vw, 5rem);
   align-items: center;
 }
-.split__text { max-width: 30rem; }
+.split__text { max-width: 34rem; }
 .split__text .section-title { margin-bottom: 1rem; text-align: left; }
 .split__lead {
   margin-bottom: 1.8rem;
@@ -401,7 +401,10 @@ body { overflow-x: clip; }
 }
 .split__carousel { min-width: 0; }
 
-.carousel--split .carousel__item { width: min(290px, 70vw); }
+.carousel--split .carousel__item { width: min(315px, 70vw); }
+
+/* Kaarten in carousels: staand (2 op 3), net als bij Reisjunk */
+.carousel .card { aspect-ratio: 2 / 3; }
 .carousel--split .carousel__controls { justify-content: flex-start; }
 
 @media (max-width: 860px) {
