@@ -2,8 +2,7 @@
 title: "7 toeristische must-sees in Rome die de hype echt waard zijn"
 region: Europa
 country: Italië
-destination: Rome
-otherDestinations: [Vaticaan]
+destination: [Rome, Vaticaanstad]
 description: "Welke bekende bezienswaardigheden in Rome zijn de rijen en drukte echt waard? Een eerlijk overzicht van 7 klassiekers met praktische tips om het slim aan te pakken."
 date: 2026-12-27
 image: /images/hero.jpg
