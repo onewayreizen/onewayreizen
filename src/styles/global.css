@@ -282,14 +282,15 @@ a { color: inherit; }
   width: calc(var(--cols, 1) * var(--col-w) + (var(--cols, 1) - 1) * var(--col-gap));
   flex: none;
 }
-/* Lange lijsten lopen door in een tweede kolom, naast het eerste land */
+/* Lange lijsten lopen door in een tweede kolom, naast het eerste land.
+   Elke kolom wordt los gevuld (en gelijk verdeeld), zodat een land dat op twee
+   regels past de andere kolom niet uit de pas laat lopen. */
 .drop--wide .drop__list {
-  display: grid;
-  grid-auto-flow: column;
-  grid-template-rows: repeat(var(--rows, 1), auto);
-  grid-template-columns: repeat(var(--cols, 1), var(--col-w));
+  column-count: var(--cols, 1);
   column-gap: var(--col-gap);
+  column-fill: balance;
 }
+.drop--wide .drop__list li { break-inside: avoid; }
 .drop--wide .drop__col { margin-bottom: 0; }
 .drop--wide li a { padding: 0.17rem 0; }
 
