@@ -14,6 +14,9 @@ Puglia, de hak van de Italiaanse laars, is een van de fijnste regio's in Zuid-It
 
 Deze route neemt je mee langs alle grote hoogtepunten en een aantal minder bekende stops, inclusief een klein uitstapje over de regio-grens naar Matera. Reken op ongeveer tien dagen tot twee weken om alles in een prettig tempo te zien.
 
+![](/images/italie/alberobello-5.jpg)
+![](/images/italie/matera-1.jpg)
+
 ## 1. Foggia en Trani
 
 In het noorden van Puglia vormt Foggia voor veel reizigers een logisch startpunt of doorreisstop, bijvoorbeeld als je vanaf het noorden met de auto of trein komt. De stad zelf is niet de mooiste van de regio, maar het omliggende platteland en de korte afstand naar de kust maken het een handig begin.
@@ -25,6 +28,9 @@ Rijd vanaf hier richting de kust naar Trani. Dit is een van de mooiste havenstad
 Vervolg je route langs de kust naar Bari, de hoofdstad van de regio. Sla de moderne winkelstraten over en duik direct Bari Vecchia in, het historische centrum. Hier is het heerlijk om zonder plan door de smalle steegjes te dwalen.
 
 In de beroemde straat Strada delle Orecchiette zitten lokale vrouwen nog gewoon buiten aan houten tafels verse pasta te rollen. Proef onderweg ook zeker een stuk focaccia barese bij een van de bakkerijen.
+
+![](/images/italie/bari-1.jpg)
+![](/images/italie/bari-3.jpg)
 
 ## 3. Polignano a Mare en Monopoli
 
@@ -44,11 +50,17 @@ Net over de grens in de regio Basilicata ligt Matera, een van de meest bijzonder
 
 Dwaal zowel overdag als in de avond door het doolhof van trappen en steegjes. Zodra het donker wordt en de lichtjes in de grotwoningen aangaan, lijkt Matera net een filmset.
 
+![](/images/italie/matera-4.jpg)
+![](/images/italie/matera-5.jpg)
+
 ## 6. Alberobello
 
 Terug in Puglia is Alberobello bijna niet te missen. Dit stadje staat wereldwijd bekend om de trulli, kleine ronde witte huisjes met puntige grijze stenen daken. In de wijk Rione Monti staan honderden trulli dicht op elkaar.
 
 Het is er midden op de dag ontzettend druk met toeristen en souvenirwinkeltjes, dus kom zo vroeg mogelijk in de ochtend of juist aan het einde van de middag. Loop daarna ook even door naar de rustigere wijk Aia Piccola aan de overkant voor een authentieker beeld.
+
+![](/images/italie/alberobello-6.jpg)
+![](/images/italie/alberobello-2.jpg)
 
 ## 7. De oostkust van Salento
 
