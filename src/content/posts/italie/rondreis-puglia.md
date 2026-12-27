@@ -1,5 +1,5 @@
 ---
-title: "Rondreis Puglia: complete route langs Bari, Matera, Alberobello en Salento"
+title: "Rondreis Puglia: complete route langs de beste plekken"
 region: Europa
 country: Italië
 destination: Puglia
