@@ -2,7 +2,7 @@
 title: "Rondreis Puglia: complete route langs Bari, Matera, Alberobello en Salento"
 region: Europa
 country: Italië
-destination: 
+destination: Puglia
 description: "Complete reisroute door Puglia en een stukje Basilicata: van Trani, Foggia en Bari tot Monopoli, Polignano a Mare, Gravina, Matera, Alberobello, de kust van Salento en Lecce."
 date: 2026-12-27
 image: /images/hero.jpg
