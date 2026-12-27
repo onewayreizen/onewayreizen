@@ -8,14 +8,14 @@ export const site = {
   name: 'One Way Reizen',
   tagline: 'Een reisblog zonder retourticket',
   description:
-    'Solo op pad langs 70+ landen, van drukke steden tot plekken waar bijna niemand komt. Praktische gidsen, eerlijke verhalen, zonder poespas.',
+    'Praktische gidsen en eerlijke verhalen voor als je zelf solo op pad gaat.',
 
   // Foto bovenaan de homepage en op pagina's zonder eigen foto
   heroImage: '/images/hero.jpg',
 
   home: {
     title: 'Een klein beetje van heel veel plekken',
-    text: 'Solo op pad langs 70+ landen, van drukke steden tot plekken waar bijna niemand komt. Praktische gidsen, eerlijke verhalen, zonder poespas.',
+    text: 'Praktische gidsen en eerlijke verhalen voor als je zelf solo op pad gaat.',
     regionsTitle: 'Ontdek per regio',
     latestTitle: 'Nieuwste verhalen',
     themesTitle: 'Zoek je avontuur',
