@@ -14,6 +14,9 @@ Rome is een van de drukste steden van Europa. Bij veel bekende plekken sta je al
 
 Het eerlijke antwoord is dat een groot deel van die toeristische klassiekers niet voor niets zo beroemd is. Als je ze op het juiste moment bezoekt en je tickets slim regelt, blijven het onvergetelijke plekken. Dit zijn de 7 must-sees in Rome die ondanks de drukte absoluut de moeite waard zijn.
 
+![](/images/italie/rome-.jpg)
+![](/images/italie/rome-2.jpg)
+
 ## 1. Het Colosseum en het Forum Romanum
 
 Ja, het is er altijd druk en tickets zijn soms lastig te krijgen. Toch blijft het **Colosseum** indrukwekkend zodra je er binnen staat. Pas dan voel je echt hoe absurd groot het bouwwerk is en hoeveel geschiedenis hier ligt. 
@@ -28,11 +31,15 @@ Het **Pantheon** is bijna tweeduizend jaar oud en heeft nog steeds de grootste o
 
 Sinds een paar jaar betaal je een klein bedrag entree voor het Pantheon. In het weekend en midden op de dag kan er een flinke rij staan, dus ga het liefst vroeg in de ochtend of juist wat later in de middag.
 
+![](/images/italie/rome-3.jpg)
+
 ## 3. De Trevifontein
 
 Overdag is het rond de **Trevifontein** vaak dringen voor een foto, maar toch mag je deze plek niet overslaan. De schaal van het beeldhouwwerk, ingebouwd tegen de gevel van een palazzo, en het felle blauwe water maken het een van de indrukwekkendste fonteinen ter wereld.
 
 **Tip:** Loop hier 's ochtends heel vroeg langs, rond zeven uur, of juist laat op de avond na het eten. De fontein is dan prachtig verlicht en de sfeer is een stuk relaxter dan om twee uur 's middags.
+
+![](/images/italie/rome-1.jpg)
 
 ## 4. De Vaticaanse Musea en de Sixtijnse Kapel
 
