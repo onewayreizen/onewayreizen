@@ -435,3 +435,4 @@ body { overflow-x: clip; }
 }
 
 /* Kaart-labels worden netjes afgekapt met .. als een naam te lang is (zie global.css). */
+.hero__text { text-wrap: balance; }
