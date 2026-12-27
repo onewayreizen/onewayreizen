@@ -254,16 +254,21 @@ a { color: inherit; }
    samen breder zijn dan het scherm (zoals op een smaller laptopscherm kan gebeuren). */
 .nav__item--mega { position: static; }
 .drop--wide {
+  --col-w: 10rem;      /* breedte van één lijstkolom */
+  --col-gap: 2rem;     /* ruimte tussen kolommen */
   left: auto;
   right: 0;
   width: auto;
   max-width: calc(100vw - 2rem);
 }
+/* Meer dan 6 kolommen (doordat lange lijsten doorlopen): kolommen iets smaller */
+.drop--dicht { --col-w: 9rem; --col-gap: 1.5rem; }
+.drop--zeer-dicht { --col-w: 8.2rem; --col-gap: 1.2rem; }
 .drop--wide .drop__inner {
   display: flex;
   flex-wrap: nowrap;
   align-items: flex-start;
-  gap: 2rem;
+  gap: var(--col-gap);
   width: auto;
   max-width: 100%;
   max-height: calc(100vh - var(--header-h) - 2.5rem);
@@ -274,8 +279,17 @@ a { color: inherit; }
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
-  width: 10rem;
+  /* breedte = aantal lijstkolommen (--cols, ingesteld in Header.astro) */
+  width: calc(var(--cols, 1) * var(--col-w) + (var(--cols, 1) - 1) * var(--col-gap));
   flex: none;
+}
+/* Lange lijsten lopen door in een tweede kolom, naast het eerste land */
+.drop--wide .drop__list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(var(--rows, 1), auto);
+  grid-template-columns: repeat(var(--cols, 1), var(--col-w));
+  column-gap: var(--col-gap);
 }
 .drop--wide .drop__col { margin-bottom: 0; }
 
