@@ -2,7 +2,8 @@
 title: "Rondreis China: complete route van Beijing naar Hongkong en Macau"
 region: Azië
 country: China
-destination: China
+otherCountries: [Hong Kong, Macau]
+destination: 
 description: "Complete reisroute door China inclusief Hongkong en Macau, met praktische tips voor de hogesnelheidstrein."
 date: 2026-12-27
 image: /images/hero.jpg
