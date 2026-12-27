@@ -5,7 +5,7 @@ country: Oostenrijk
 destination: Innsbruck
 description: "Wat kun je zien in een halve dag in Innsbruck? Een compacte route langs de Altstadt, het Gouden Dak, de Inn-kade en de Nordkette voor een snelle tussenstop."
 date: 2026-12-27
-image: /images/hero.jpg
+image: /images/oostenrijk/innsbruck-4.jpg
 themes: []
 featured: false
 ---
@@ -13,6 +13,9 @@ featured: false
 Innsbruck is een van de fijnste steden voor een korte tussenstop. Je zit midden in de Alpen, het centrum is compact en de combinatie van pastelkleurige gevels en steile bergwanden op de achtergrond werkt altijd, of je nu op doorreis bent met de trein, auto of camper.
 
 Met een halve dag sla je de grote musea over en focus je op de sfeer, de oude binnenstad en een goed uitzichtpunt.
+
+ ![](/images/oostenrijk/innsbruck-1.jpg)
+ ![](/images/oostenrijk/innsbruck-2.jpg)
 
 ## De route in een paar uur
 
@@ -25,8 +28,13 @@ Loop vanaf de oude binnenstad de brede Maria-Theresien-Straße op. Dit is de bel
 ### 3. De Inn en de gekleurde huizen
 Wandel terug richting de rivier de Inn en steek een van de bruggen over. Vanaf de overkant heb je dat klassieke Innsbruck-beeld: de rijen gekleurde huizen langs het water met daarachter de hoge kalksteenwanden van de Nordkette.
 
+![](/images/oostenrijk/innsbruck-4.jpg)
+![](/images/oostenrijk/innsbruck-6.jpg)
+
 ### 4. Kort uitzichtpunt: Hungerburg of Bergisel
 Heb je nog anderhalf tot twee uur over, kies dan één extra stop in plaats van alles half te doen. Met de Hungerburgbahn sta je in no time boven het centrum voor een wijder uitzicht over het dal. Reis je met de auto of heb je zin in wat anders, dan is de skischans bij Bergisel een opvallend modern contrast.
+
+![](/images/oostenrijk/innsbruck-3.jpg)
 
 ## Eten en drinken tussendoor
 Voor een snelle lunch of koffiepauze hoef je niet ver te zoeken. Een stuk apfelstrudel of een warme knödel past precies bij een koude of actieve dag in Tirol, en de meeste plekken rond de zijstraten van de Altstadt zijn prima te doen zonder lange wachttijd.
