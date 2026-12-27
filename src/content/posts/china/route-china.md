@@ -66,11 +66,11 @@ Onderweg naar het uiterste zuiden maak je een korte tussenstop van een dag in **
 
 ## 9. Hongkong
 
-Met de snelle trein sta je vanuit Guangzhou in minder dan een uur midden in **Hongkong**. Hoewel het officieel bij China hoort, voelt alles hier meteen anders: eigen munt, eigen immigratie en een geweldige mix van hoogbouw, drukke markten, groene heuvels en stranden. Pak de Star Ferry over de haven, ga met de tram naar Victoria Peak en ontdek zowel Kowloon als Hongkong Island.
+Met de snelle trein sta je vanuit Guangzhou in minder dan een uur midden in **Hongkong**. Hoewel het officieel bij China hoort, voelt alles hier meteen anders: eigen munt, eigen immigratie en een geweldige mix van hoogbouw, drukke markten, groene heuvels en stranden. Pak de Star Ferry over de haven, ga met de tram naar Victoria Peak en ontdek zowel Kowloon als Hongkong Island. [**Hier vind je alle informatie over Hongkong**](/bestemmingen/azie/hong-kong/).
 
 ## 10. Macau
 
-Sluit je reis af met een makkelijke **dagtrip naar Macau** vanaf Hongkong. Met de hogesnelheidsferry of de brugbus sta je er in ongeveer een uur. In één dag zie je de Portugese voorgevel van de Ruins of Saint Paul, Senado Square, Taipa Village en de enorme casinoresorts op de Cotai Strip, voordat je aan het einde van de dag terugkeert naar Hongkong.
+Sluit je reis af met een makkelijke **dagtrip naar Macau** vanaf Hongkong. Met de hogesnelheidsferry of de brugbus sta je er in ongeveer een uur. In één dag zie je de Portugese voorgevel van de Ruins of Saint Paul, Senado Square, Taipa Village en de enorme casinoresorts op de Cotai Strip, voordat je aan het einde van de dag terugkeert naar Hongkong. Meer over Macau? [**Klik dan hier**](/bestemmingen/azie/macau/)
 
 ## Praktische tips voor reizen door China
 
