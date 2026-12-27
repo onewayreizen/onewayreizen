@@ -1,4 +1,4 @@
 ---
-country: Ecuador
-beschrijving: Het land met indrukwekkende vulkanen, kleurrijke steden, prachtige natuur en avontuurlijke reizen.
+country: China
+beschrijving: Van de Chinese Muur tot futuristische megasteden en eeuwenoude tempels, een land van extremen.
 ---
