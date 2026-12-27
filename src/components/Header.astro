@@ -15,22 +15,42 @@ const dropdownThemes = themes.filter((t) => t.slug !== REISGIDSEN_SLUG);
 
 // Verdeelt de werelddelen over kolommen, zonder er ooit één middenin te knippen
 // (dan zou bijv. "Japan" los komen te bungelen zonder herhaald "Azië"-kopje erboven).
-// Elke kolom wordt zo gelijk mogelijk gevuld naar aantal landen, tot een maximum
-// van 6 kolommen. Past zich vanzelf aan als er werelddelen of landen bijkomen.
+//
+// MAX_RIJEN: zodra een werelddeel meer landen heeft dan dit getal, loopt de lijst
+// door in een tweede kolom ónder hetzelfde kopje (de tweede kolom begint op de hoogte
+// van het eerste land). Zo past het menu altijd in beeld zonder scrollbalk.
+// Wil je dat het eerder doorloopt, zet het getal lager (bijv. 12). Dan zie je het meteen.
+const MAX_RIJEN = 20;
+
+function indeling(region) {
+  const aantal = region.countries.length;
+  const kolommen = Math.max(1, Math.ceil(aantal / MAX_RIJEN));
+  const rijen = Math.max(1, Math.ceil(aantal / kolommen));
+  return { region, kolommen, rijen };
+}
+
+// Elke kolom wordt zo gelijk mogelijk gevuld, tot een maximum van 6 kolommen.
+// Past zich vanzelf aan als er werelddelen of landen bijkomen.
 function verdeelInKolommen(regions, aantalKolommen) {
-  const kolommen = Array.from({ length: aantalKolommen }, () => ({ regions: [], gewicht: 0 }));
-  const volgorde = [...regions].sort((a, b) => b.countries.length - a.countries.length);
-  for (const region of volgorde) {
-    kolommen.sort((a, b) => a.gewicht - b.gewicht);
-    kolommen[0].regions.push(region);
-    kolommen[0].gewicht += region.countries.length + 1;
+  const bakken = Array.from({ length: aantalKolommen }, () => ({ items: [], gewicht: 0 }));
+  const volgorde = regions.map(indeling).sort((a, b) => b.rijen - a.rijen);
+  for (const item of volgorde) {
+    bakken.sort((a, b) => a.gewicht - b.gewicht);
+    bakken[0].items.push(item);
+    bakken[0].gewicht += item.rijen + 1;
   }
-  return kolommen
-    .map((k) => k.regions.sort((a, b) => a.name.localeCompare(b.name, 'nl')))
-    .filter((r) => r.length > 0);
+  return bakken
+    .filter((b) => b.items.length > 0)
+    .map((b) => ({
+      items: b.items.sort((x, y) => x.region.name.localeCompare(y.region.name, 'nl')),
+      kolommen: Math.max(...b.items.map((i) => i.kolommen)),
+    }));
 }
 const aantalKolommen = Math.min(6, Math.max(regions.length, 1));
 const megaKolommen = verdeelInKolommen(regions, aantalKolommen);
+// Totale breedte in "kolommen": bij veel kolommen worden ze iets smaller
+const totaalKolommen = megaKolommen.reduce((som, k) => som + k.kolommen, 0);
+const dichtheid = totaalKolommen > 8 ? 'drop--zeer-dicht' : totaalKolommen > 6 ? 'drop--dicht' : '';
 ---
 
 <header
@@ -50,15 +70,15 @@ const megaKolommen = verdeelInKolommen(regions, aantalKolommen);
           Bestemmingen
           <svg class="chevron" viewBox="0 0 12 8" width="10" height="7" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <div class="drop drop--wide">
+        <div class:list={['drop', 'drop--wide', dichtheid]}>
           <div class="drop__inner">
             {regions.length === 0 && <p class="drop__empty">Binnenkort meer bestemmingen.</p>}
             {megaKolommen.map((kolom) => (
-              <div class="drop__column">
-                {kolom.map((region) => (
+              <div class="drop__column" style={`--cols:${kolom.kolommen}`}>
+                {kolom.items.map(({ region, kolommen, rijen }) => (
                   <div class="drop__col">
                     <a class="drop__region" href={region.url}>{region.name}</a>
-                    <ul>
+                    <ul class="drop__list" style={`--cols:${kolommen};--rows:${rijen}`}>
                       {region.countries.map((country) => (
                         <li><a href={country.url}>{country.name}</a></li>
                       ))}
