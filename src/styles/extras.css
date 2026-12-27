@@ -436,14 +436,21 @@
   text-overflow: ellipsis;
 }
 /* ============================================================
-   LICHTERE LOOK: menubalk na scrollen, groene vlakken
-   (verwijder dit hele blok om terug te gaan naar de donkere versie)
+   WITTE LOOK: veel wit, kleur alleen als accent
+   (verwijder dit hele blok om terug te gaan naar de oude look)
    ============================================================ */
 
-/* ---- Menubalk: na het scrollen licht in plaats van zwart ---- */
+/* ---- Basiskleuren: wit en heel zacht grijs ---- */
+:root {
+  --paper: #FFFFFF;
+  --sand: #F7F5F0;
+  --line: #E8E4DB;
+}
+
+/* ---- Menubalk: na het scrollen wit ---- */
 .site-header.is-solid,
 .site-header.is-open {
-  background: rgba(246, 244, 239, 0.96);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(8px);
   color: var(--ink);
   box-shadow: 0 1px 0 var(--line);
@@ -451,7 +458,7 @@
 .site-header.is-solid .logo,
 .site-header.is-open .logo { color: var(--ink); }
 .site-header.is-solid .logo__two,
-.site-header.is-open .logo__two { color: var(--clay-dark); }
+.site-header.is-open .logo__two { color: var(--clay); }
 .site-header.is-solid .nav__link,
 .site-header.is-open .nav__link { color: var(--ink); }
 .site-header.is-solid .nav__link:hover,
@@ -463,35 +470,58 @@
 .site-header.is-solid .burger span,
 .site-header.is-open .burger span { background: var(--ink); }
 
-/* ---- Mobiel menu: ook licht ---- */
 @media (max-width: 900px) {
-  .site-header.is-open .mobile-menu { background: var(--paper); }
+  .site-header.is-open .mobile-menu { background: #fff; }
   .mobile-menu details,
   .mobile-menu__link { border-bottom-color: var(--line); }
   .mobile-menu summary,
   .mobile-menu__link { color: var(--ink); }
   .mobile-menu summary::after {
-    border-right-color: var(--clay-dark);
-    border-bottom-color: var(--clay-dark);
+    border-right-color: var(--clay);
+    border-bottom-color: var(--clay);
   }
-  .mobile-menu__sub a { color: var(--ink-soft); }
-  .mobile-menu__all { color: var(--clay-dark) !important; }
+  .mobile-menu__sub a,
   .mobile-menu__group a { color: var(--ink-soft); }
+  .mobile-menu__all { color: var(--clay-dark) !important; }
   .mobile-menu__group .mobile-menu__region { color: var(--ink); }
 }
 
-/* ---- Strook met "70+ landen": zacht zand in plaats van donkergroen ---- */
-.stats { background: var(--sand); color: var(--ink); }
-.stat__value { color: var(--clay-dark); }
+/* ---- Strook met "70+ landen": wit met dunne lijnen, cijfers in terracotta ---- */
+.stats {
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
+.stat__value { color: var(--clay); }
 .stat__label { color: var(--ink-soft); }
 
-/* ---- "Zoek je avontuur"-balk: lichte saliegroene tint ---- */
-.section--dark { background: #E3E8D9; color: var(--ink); }
+/* ---- "Zoek je avontuur": wit, met terracotta knopjes als accent ---- */
+.section--dark {
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+}
 .section--dark .section-sub { color: var(--ink-soft); }
-.section--dark .section-eyebrow { color: var(--clay-dark); }
+.section--dark .section-eyebrow { color: var(--clay); }
 .section--dark .chip {
   color: var(--ink);
-  border-color: rgba(42, 38, 32, 0.22);
-  background: rgba(255, 255, 255, 0.55);
+  background: #fff;
+  border: 1.5px solid var(--line);
+  border-bottom: 2px solid var(--clay);
 }
-.section--dark .chip:hover { background: var(--clay-dark); border-color: var(--clay-dark); color: #fff; }
+.section--dark .chip:hover {
+  background: var(--clay-dark);
+  border-color: var(--clay-dark);
+  color: #fff;
+}
+
+/* ---- Footer: wit met een dunne lijn erboven ---- */
+.site-footer {
+  background: #fff;
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+.site-footer__inner { border-bottom-color: var(--line); }
+.site-footer__text { color: var(--ink-soft); }
+.site-footer__nav a:hover { color: var(--clay-dark); }
+.site-footer__bottom { color: var(--ink-soft); }
