@@ -6,7 +6,7 @@ destination: Lugano
 description: "Wat kun je zien in een halve dag in Lugano? Een praktische wandelroute langs het meer, Parco Ciani, het oude centrum en Monte Brè of San Salvatore."
 date: 2026-12-27
 image: /images/hero.jpg
-themes: [Reisgidsen, Reisvoorbereiding]
+themes: []
 featured: false
 ---
 
