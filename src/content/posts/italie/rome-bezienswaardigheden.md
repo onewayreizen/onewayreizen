@@ -5,7 +5,7 @@ country: Italië
 destination: [Rome, Vaticaanstad]
 description: "Welke bekende bezienswaardigheden in Rome zijn de rijen en drukte echt waard? Een eerlijk overzicht van 7 klassiekers met praktische tips om het slim aan te pakken."
 date: 2026-12-27
-image: /images/hero.jpg
+image: /images/italie/rome-3.jpg
 themes: []
 featured: false
 ---
