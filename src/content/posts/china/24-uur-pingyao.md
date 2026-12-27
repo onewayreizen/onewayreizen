@@ -5,7 +5,7 @@ country: China
 destination: Pingyao
 description: "Complete gids voor 24 uur in de oude ommuurde stad Pingyao in China: van de stadsmuren en het oude bankhuis Rishengchang tot de rode lantaarns in de avond en praktische reistips."
 date: 2026-12-27
-image: /images/hero.jpg
+image: /images/china/pingyao-4.jpg
 themes: []
 featured: false
 ---
@@ -20,6 +20,8 @@ Begin je dag het liefst vroeg met een wandeling over de **stadsmuren van Pingyao
 
 Je hoeft niet per se de hele ronde te lopen als je daar geen zin in hebt. Een stuk tussen de zuidpoort en de westpoort geeft je al een heel goed beeld van de stad van bovenaf.
 
+![](/images/china/pingyao-5.jpg)
+
 ## Middag: oude banken, straatjes en binnenplaatsen
 
 Na je wandeling over de muur duik je het historische centrum in. De meeste bekende bezienswaardigheden liggen aan of vlak bij de hoofdstraten **South Street** en **West Street**.
@@ -29,11 +31,17 @@ Na je wandeling over de muur duik je het historische centrum in. De meeste beken
 * **Confuciustempel:** Een van de rustigste en mooiste complexen van de stad, met oude houten gebouwen, stenen bruggen en schaduwrijke bomen.
 * **De zijstraatjes:** De hoofdstraten kunnen overdag behoorlijk druk zijn met toeristen en souvenirwinkels. Loop vooral een paar willekeurige zijstraten in, daar vind je nog het rustige, gewone leven tussen de verweerde grijze muren.
 
+![](/images/china/pingyao-2.jpg)
+![](/images/china/pingyao-3.jpg)
+
 ## Avond: rode lantaarns en lokaal eten
 
 Blijf zeker een nacht in Pingyao slapen, want zodra de dagjesmensen weg zijn en het donker wordt, verandert de hele sfeer. Overal in de smalle straten gaan honderden **rode lantaarns** aan en de houten gevels worden warm verlicht. Het is een van de sfeervolste momenten om zonder plan rond te dwalen.
 
 Pingyao staat bekend om een paar specifieke streekgerechten die je op bijna elke menukaart tegenkomt, zoals **Pingyao beef** en verschillende soorten handgemaakte noedels. Zoek een klein lokaal restaurantje iets weg van het drukste kruispunt en je eet er heerlijk en betaalbaar.
+
+![](/images/china/pingyao-4.jpg)
+![](/images/china/pingyao-1.jpg)
 
 ## Praktische tips voor Pingyao
 
