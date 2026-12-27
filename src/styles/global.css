@@ -122,9 +122,13 @@ a { color: inherit; }
 .site-header.is-solid,
 .site-header.is-open {
   background: rgba(255, 255, 255, 0.97);
-  backdrop-filter: blur(8px);
   color: var(--ink);
   box-shadow: 0 1px 0 var(--line);
+}
+/* Vervagingseffect alleen op groot scherm: op een telefoon zou het mobiele menu er onzichtbaar door worden */
+@media (min-width: 901px) {
+  .site-header.is-solid,
+  .site-header.is-open { backdrop-filter: blur(8px); }
 }
 .site-header.is-solid .logo,
 .site-header.is-open .logo { color: var(--ink); }
