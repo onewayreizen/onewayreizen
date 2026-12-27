@@ -254,16 +254,15 @@ a { color: inherit; }
    samen breder zijn dan het scherm (zoals op een smaller laptopscherm kan gebeuren). */
 .nav__item--mega { position: static; }
 .drop--wide {
-  --col-w: 10rem;      /* breedte van één lijstkolom */
-  --col-gap: 2rem;     /* ruimte tussen kolommen */
+  --col-gap: 1.6rem;   /* ruimte tussen kolommen */
+  /* Breedte van één lijstkolom: maximaal 10rem, maar smaller zodra er meer kolommen
+     zijn (--units, ingesteld in Header.astro), zodat het menu nooit breder wordt dan het scherm */
+  --col-w: min(10rem, calc((min(100vw - 2rem, var(--container)) - 3.6rem - (var(--units, 6) - 1) * var(--col-gap)) / var(--units, 6)));
   left: auto;
   right: 0;
   width: auto;
   max-width: calc(100vw - 2rem);
 }
-/* Meer dan 6 kolommen (doordat lange lijsten doorlopen): kolommen iets smaller */
-.drop--dicht { --col-w: 9rem; --col-gap: 1.5rem; }
-.drop--zeer-dicht { --col-w: 8.2rem; --col-gap: 1.2rem; }
 .drop--wide .drop__inner {
   display: flex;
   flex-wrap: nowrap;
@@ -292,6 +291,7 @@ a { color: inherit; }
   column-gap: var(--col-gap);
 }
 .drop--wide .drop__col { margin-bottom: 0; }
+.drop--wide li a { padding: 0.17rem 0; }
 
 /* Hamburgerknop (alleen op telefoon/tablet) */
 .burger {
@@ -777,7 +777,7 @@ a.tag:hover { background: rgba(255, 255, 255, 0.3); text-decoration: none; }
 .prose > * + * { margin-top: 1.25em; }
 .prose > .article-title {
   margin: 0 0 1.2rem;
-  font-size: clamp(1.9rem, 1.3rem + 2.2vw, 2.8rem);
+  font-size: clamp(1.6rem, 1.15rem + 1.6vw, 2.2rem);
   letter-spacing: -0.025em;
 }
 .prose > .article-title + p { font-size: 1.28rem; line-height: 1.65; }
