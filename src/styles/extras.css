@@ -532,3 +532,18 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.025em; }
 /* Zoek je avontuur: kleinere knopjes die netjes in het midden staan */
 .section--dark .chips { justify-content: center; gap: 0.6rem; }
 .section--dark .chip { padding: 0.4rem 0.9rem; font-size: 0.85rem; }
+
+/* ---- "Enkele reis naar..": foto over de volle breedte ---- */
+body { overflow-x: clip; }
+
+.spotlight-wrap { padding-block: 0; }
+.spotlight {
+  width: 100vw;
+  left: 50%;
+  margin-left: -50vw;
+  border-radius: 0;
+}
+/* tekst blijft op dezelfde lijn staan als de rest van de pagina */
+.spotlight__body {
+  padding-left: max(1.25rem, calc((100vw - var(--container)) / 2));
+}
