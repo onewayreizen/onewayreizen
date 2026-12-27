@@ -435,3 +435,63 @@
   overflow: hidden;
   text-overflow: ellipsis;
 }
+/* ============================================================
+   LICHTERE LOOK: menubalk na scrollen, groene vlakken
+   (verwijder dit hele blok om terug te gaan naar de donkere versie)
+   ============================================================ */
+
+/* ---- Menubalk: na het scrollen licht in plaats van zwart ---- */
+.site-header.is-solid,
+.site-header.is-open {
+  background: rgba(246, 244, 239, 0.96);
+  backdrop-filter: blur(8px);
+  color: var(--ink);
+  box-shadow: 0 1px 0 var(--line);
+}
+.site-header.is-solid .logo,
+.site-header.is-open .logo { color: var(--ink); }
+.site-header.is-solid .logo__two,
+.site-header.is-open .logo__two { color: var(--clay-dark); }
+.site-header.is-solid .nav__link,
+.site-header.is-open .nav__link { color: var(--ink); }
+.site-header.is-solid .nav__link:hover,
+.site-header.is-open .nav__link:hover { color: var(--clay-dark); }
+.site-header.is-solid .nav__search,
+.site-header.is-open .nav__search { color: var(--ink); }
+.site-header.is-solid .nav__search:hover,
+.site-header.is-open .nav__search:hover { background: rgba(42, 38, 32, 0.07); }
+.site-header.is-solid .burger span,
+.site-header.is-open .burger span { background: var(--ink); }
+
+/* ---- Mobiel menu: ook licht ---- */
+@media (max-width: 900px) {
+  .site-header.is-open .mobile-menu { background: var(--paper); }
+  .mobile-menu details,
+  .mobile-menu__link { border-bottom-color: var(--line); }
+  .mobile-menu summary,
+  .mobile-menu__link { color: var(--ink); }
+  .mobile-menu summary::after {
+    border-right-color: var(--clay-dark);
+    border-bottom-color: var(--clay-dark);
+  }
+  .mobile-menu__sub a { color: var(--ink-soft); }
+  .mobile-menu__all { color: var(--clay-dark) !important; }
+  .mobile-menu__group a { color: var(--ink-soft); }
+  .mobile-menu__group .mobile-menu__region { color: var(--ink); }
+}
+
+/* ---- Strook met "70+ landen": zacht zand in plaats van donkergroen ---- */
+.stats { background: var(--sand); color: var(--ink); }
+.stat__value { color: var(--clay-dark); }
+.stat__label { color: var(--ink-soft); }
+
+/* ---- "Zoek je avontuur"-balk: lichte saliegroene tint ---- */
+.section--dark { background: #E3E8D9; color: var(--ink); }
+.section--dark .section-sub { color: var(--ink-soft); }
+.section--dark .section-eyebrow { color: var(--clay-dark); }
+.section--dark .chip {
+  color: var(--ink);
+  border-color: rgba(42, 38, 32, 0.22);
+  background: rgba(255, 255, 255, 0.55);
+}
+.section--dark .chip:hover { background: var(--clay-dark); border-color: var(--clay-dark); color: #fff; }
