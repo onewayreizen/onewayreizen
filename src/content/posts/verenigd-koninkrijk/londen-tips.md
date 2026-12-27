@@ -6,7 +6,7 @@ destination: Londen
 description: "Ontdek wat je echt niet mag missen in Londen: van Borough Market en uitzichtpunten tot musea, wijken zoals Shoreditch en Camden en slimme bespaartips."
 date: 2026-12-27
 image: /images/hero.jpg
-themes: [Reisgidsen, Reisvoorbereiding]
+themes: []
 featured: false
 ---
 
