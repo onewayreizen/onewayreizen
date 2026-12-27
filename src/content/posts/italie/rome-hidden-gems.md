@@ -24,7 +24,7 @@ Vlak naast het sleutelgat op dezelfde heuvel ligt het Giardino degli Aranci, off
 
 ## 3. Fietsen over de Via Appia
 
-Wil je even helemaal ontsnappen aan het verkeer en de drukte van het centrum, huur dan een fiets voor de Via Appia Antica. Dit is een van de oudste en bekendste wegen uit de Romeinse tijd. Je fietst hier over grote, eeuwenoude stenen tussen pijnbomen, oude graftombes, restanten van villa's en groene weilanden door. Het voelt alsof je mijlenver buiten Rome bent, terwijl je op korte afstand van de stad zit. Lees ook mijn uitgebreide post over [fietsen over de Via Appia](/fietsen-via-appia-rome) voor de beste route en verhuurtips.
+Wil je even helemaal ontsnappen aan het verkeer en de drukte van het centrum, huur dan een fiets voor de Via Appia Antica. Dit is een van de oudste en bekendste wegen uit de Romeinse tijd. Je fietst hier over grote, eeuwenoude stenen tussen pijnbomen, oude graftombes, restanten van villa's en groene weilanden door. Het voelt alsof je mijlenver buiten Rome bent, terwijl je op korte afstand van de stad zit. Lees ook mijn uitgebreide post over [**fietsen over de Via Appia**](/fietsen-via-appia-rome) voor de beste route en verhuurtips.
 
 ## 4. Palazzo Zuccari, het gebouw met de monsters
 
