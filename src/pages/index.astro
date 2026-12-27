@@ -12,7 +12,7 @@ const { posts, themes } = await getData();
 // "Jouw volgende avontuur": favoriete artikelen (featured: true), altijd uit
 // verschillende landen, aangevuld met de nieuwste artikelen als er nog geen 4
 // favorieten zijn gemarkeerd.
-const avontuur = kiesUitverschillendeLanden(posts, 4);
+const avontuur = kiesUitverschillendeLanden(posts, 6);
 
 // "Nieuwste verhalen": de 6 nieuwste artikelen van de site, in een carousel
 const nieuwste = posts.slice(0, 6);
