@@ -5,7 +5,7 @@ country: Italië
 destination: Puglia
 description: "Complete reisroute door Puglia en een stukje Basilicata: van Trani, Foggia en Bari tot Monopoli, Polignano a Mare, Gravina, Matera, Alberobello, de kust van Salento en Lecce."
 date: 2026-12-27
-image: /images/hero.jpg
+image: /images/italie/alberobello-header.jpg
 themes: [Reisgidsen,]
 featured: false
 ---
