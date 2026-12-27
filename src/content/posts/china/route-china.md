@@ -6,7 +6,7 @@ otherCountries: [Hongkong, Macau]
 destination: 
 description: "Complete reisroute door China inclusief Hongkong en Macau, met praktische tips voor de hogesnelheidstrein."
 date: 2026-12-27
-image: /images/hero.jpg
+image: /images/china/beijing-guide-header.jpg
 themes: [Reisgidsen]
 featured: false
 ---
