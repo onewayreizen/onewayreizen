@@ -17,6 +17,8 @@ Begin je Beijing-avontuur op het Tiananmenplein, ook wel het Plein van de Hemels
 
 Vanaf het plein loop je zo de Verboden Stad in, het voormalige keizerlijke paleiscomplex en absoluut een van de hoogtepunten van heel Beijing. Dit ommuurde complex, gebouwd tussen 1406 en 1420, bestaat uit bijna duizend gebouwen en was eeuwenlang verboden terrein voor gewone burgers. Trek hier zeker een paar uur voor uit: je dwaalt langs indrukwekkende poorten, binnenplaatsen en rijk gedecoreerde gebedshallen. Een audiotour of gids is een echte aanrader, simpelweg omdat de geschiedenis en symboliek achter elk gebouw anders grotendeels aan je voorbij zal gaan.
 
+Loop na je bezoek aan de Verboden Stad direct door de noordelijke uitgang naar Jingshan Park, precies aan de overkant van de straat. Een korte wandeling naar het hoogste paviljoen op de heuvel geeft je het allerbeste uitzicht over de eindeloze zee van gouden daken van de Verboden Stad.
+
 **Praktische tips voor dag 1:**
 
 - Koop je tickets voor de Verboden Stad ruim van tevoren online. Op drukke dagen zijn ze soms al dagen van tevoren uitverkocht.
@@ -56,6 +58,15 @@ Het Zomerpaleis is minstens twee keer zo groot als de Verboden Stad, dus verwach
 - Combineer je beide bezienswaardigheden op één dag, begin dan zo vroeg mogelijk bij het Zomerpaleis, zodat je daarna nog voldoende tijd overhoudt voor Temple of Heaven.
 - Ook hier geldt: comfortabele schoenen zijn onmisbaar, de wandelafstanden binnen het Zomerpaleis zijn aanzienlijk.
 
+## Bonusdagen: wat kun je nog meer doen in Beijing?
+
+Heb je vier, vijf dagen of zelfs een hele week de tijd in Beijing? Dan zijn dit fijne plekken om aan je planning toe te voegen.
+
+* **Slenteren door de hutongs:** De oude, smalle volksbuurten rondom het Drum en Bell Tower plein geven een compleet ander beeld van de stad dan de brede boulevards. Hier zie je nog het gewone straatleven, kleine eettentjes en traditionele binnenplaatsen.
+* **Lametempel:** De Yonghe Gong tempel is een sfeervolle en kleurrijke Tibetaans boeddhistische tempel midden in de stad, vol wierookwalmen en een gigantisch houten Boeddhabeeld.
+* **798 Art District:** Een oud fabrieksterrein vol moderne kunstgaleries, straatkunst, bijzondere beelden en goede koffietentjes. Leuk als je even iets compleet moderns wilt zien tussen alle eeuwenoude paleizen door.
+* **Olympisch Park:** Vooral aan het begin van de avond is het leuk om langs het beroemde Vogelnest stadion en de verlichte Water Cube te wandelen.
+
 ## Praktische tips voor je hele verblijf
 
 **Vervoer.** Beijing is enorm, en het verkeer kan een ware nachtmerrie zijn. De metro is over het algemeen de snelste en makkelijkste manier om je door de stad te verplaatsen, zeker tijdens spitsuren.
@@ -68,6 +79,12 @@ Het Zomerpaleis is minstens twee keer zo groot als de Verboden Stad, dus verwach
 
 **Eten.** Beijing staat natuurlijk bekend om de Peking eend, en een bezoek aan de stad is niet compleet zonder dit gerecht geproefd te hebben. Waag je verder ook aan de lokale streetfood en de talloze kleine restaurantjes verspreid door de stad voor een authentieke culinaire ervaring.
 
+* **Apps en betalen:** Contant geld wordt in China nauwelijks nog gebruikt en buitenlandse pinpassen werken niet overal direct. Koppel voor vertrek je Nederlandse bankkaart of creditcard aan **Alipay** of **WeChat Pay**. Ook voor de metro, een taxi via **DiDi** en restaurantjes heb je deze apps dagelijks nodig.
+  
+* **Paspoort altijd op zak:** Bij vrijwel elke grote bezienswaardigheid en soms zelfs bij parken dient je paspoort als toegangsbewijs.
+
+* **Internet en kaarten:** Google Maps en WhatsApp werken niet zonder extra maatregelen. Gebruik **Apple Maps** of **Amap** voor de navigatie en zorg vooraf voor een werkende eSIM met buitenlandse roaming als je bereikbaar wilt blijven op je eigen apps.
+  
 ## Is drie dagen genoeg voor Beijing?
 
 Voor de belangrijkste hoogtepunten wel, al is dit met dit schema een stevig programma zonder veel ruimte voor extra's. Beijing is met ruim 21 miljoen inwoners zo groot dat je er in theorie weken kunt doorbrengen zonder uitgekeken te raken. Met deze drie goed geplande dagen pak je echter alle absolute musts mee: de historische pracht van de Verboden Stad, de overweldigende Chinese Muur, en de rust van het Zomerpaleis en Temple of Heaven. Combineer je je reis met andere Chinese steden zoals Xi'an of Shanghai, dan vormt Beijing een uitstekend startpunt of afsluiter van je rondreis.
