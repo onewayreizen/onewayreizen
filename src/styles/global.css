@@ -426,6 +426,14 @@ a { color: inherit; }
   letter-spacing: -0.028em;
   text-shadow: 0 2px 28px rgba(0, 0, 0, 0.28);
 }
+/* Titel op de foto van artikelen en andere pagina's: kleiner, zodat de foto zichtbaar blijft.
+   De homepage (hero--xl) en Over mij (hero--center) houden hun grote kop.
+   Wil je hem nog kleiner of groter? Pas de getallen in clamp() aan: (kleinste, meegroeiend, grootste). */
+.hero:not(.hero--xl):not(.hero--center) .hero__title {
+  max-width: 28ch;
+  font-size: clamp(1.8rem, 0.9rem + 2.8vw, 3rem);
+  line-height: 1.08;
+}
 .hero__text {
   max-width: 52ch;
   margin-top: 1.2rem;
@@ -777,7 +785,7 @@ a.tag:hover { background: rgba(255, 255, 255, 0.3); text-decoration: none; }
 .prose > * + * { margin-top: 1.25em; }
 .prose > .article-title {
   margin: 0 0 1.2rem;
-  font-size: clamp(1.6rem, 1.15rem + 1.6vw, 2.2rem);
+  font-size: clamp(1.9rem, 1.3rem + 2.2vw, 2.8rem);
   letter-spacing: -0.025em;
 }
 .prose > .article-title + p { font-size: 1.28rem; line-height: 1.65; }
