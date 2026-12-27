@@ -219,18 +219,23 @@
 
 /* ---- Kleinere kaarten voor de homepage: 4 op een rij ---- */
 
+/* Dezelfde vaste kaartmaat als in de carousels: 315 breed, 2 op 3 hoog.
+   Drie naast elkaar, in het midden van de pagina. */
 .grid--home {
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 315px);
+  justify-content: center;
+  gap: 0.65rem;
 }
-@media (max-width: 900px) {
-  .grid--home { grid-template-columns: repeat(2, 1fr); }
+.grid--home .card--compact { aspect-ratio: 2 / 3; }
+@media (max-width: 1040px) {
+  .grid--home { grid-template-columns: repeat(2, 315px); }
 }
-@media (max-width: 520px) {
-  .grid--home { grid-template-columns: 1fr; }
+@media (max-width: 700px) {
+  .grid--home { grid-template-columns: min(315px, 100%); }
 }
 
 /* Op de homepage en in carousels: alleen label en titel, geen beschrijving of datum */
-.card--compact { aspect-ratio: 4 / 5; }
+.card--compact { aspect-ratio: 2 / 3; }
 .card--compact .card__body { padding: 1.3rem; }
 .card--compact .card__label { font-size: 0.78rem; }
 .card--compact .card__title { font-size: 1.4rem; line-height: 1.2; }
