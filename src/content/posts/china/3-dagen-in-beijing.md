@@ -79,11 +79,11 @@ Heb je vier, vijf dagen of zelfs een hele week de tijd in Beijing? Dan zijn dit 
 
 **Eten.** Beijing staat natuurlijk bekend om de Peking eend, en een bezoek aan de stad is niet compleet zonder dit gerecht geproefd te hebben. Waag je verder ook aan de lokale streetfood en de talloze kleine restaurantjes verspreid door de stad voor een authentieke culinaire ervaring.
 
-* **Apps en betalen:** Contant geld wordt in China nauwelijks nog gebruikt en buitenlandse pinpassen werken niet overal direct. Koppel voor vertrek je Nederlandse bankkaart of creditcard aan **Alipay** of **WeChat Pay**. Ook voor de metro, een taxi via **DiDi** en restaurantjes heb je deze apps dagelijks nodig.
+**Apps en betalen:** Contant geld wordt in China nauwelijks nog gebruikt en buitenlandse pinpassen werken niet overal direct. Koppel voor vertrek je Nederlandse bankkaart of creditcard aan Alipay of WeChat Pay. Ook voor de metro, een taxi via DiDi en restaurantjes heb je deze apps dagelijks nodig.
   
-* **Paspoort altijd op zak:** Bij vrijwel elke grote bezienswaardigheid en soms zelfs bij parken dient je paspoort als toegangsbewijs.
+**Paspoort altijd op zak:** Bij vrijwel elke grote bezienswaardigheid en soms zelfs bij parken dient je paspoort als toegangsbewijs.
 
-* **Internet en kaarten:** Google Maps en WhatsApp werken niet zonder extra maatregelen. Gebruik **Apple Maps** of **Amap** voor de navigatie en zorg vooraf voor een werkende eSIM met buitenlandse roaming als je bereikbaar wilt blijven op je eigen apps.
+**Internet en kaarten:** Google Maps en WhatsApp werken niet zonder extra maatregelen. Gebruik Apple Maps of Amap voor de navigatie en zorg vooraf voor een werkende eSIM met buitenlandse roaming als je bereikbaar wilt blijven op je eigen apps.
   
 ## Is drie dagen genoeg voor Beijing?
 
