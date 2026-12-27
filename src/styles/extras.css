@@ -186,8 +186,9 @@
   align-items: center;
   text-align: center;
 }
-.hero--center .hero__title,
-.hero--center .hero__text { max-width: 46ch; }
+.hero--center .hero__title { max-width: 46ch; }
+/* Ondertitel breed genoeg om op één regel te passen (op een telefoon breekt hij vanzelf af) */
+.hero--center .hero__text { max-width: 90ch; text-wrap: balance; }
 .hero--center .crumbs { justify-content: center; }
 .hero--center .hero__actions { justify-content: center; }
 
@@ -435,4 +436,3 @@ body { overflow-x: clip; }
 }
 
 /* Kaart-labels worden netjes afgekapt met .. als een naam te lang is (zie global.css). */
-.hero__text { text-wrap: balance; }
