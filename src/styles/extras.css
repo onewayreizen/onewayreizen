@@ -521,3 +521,14 @@ h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.025em; }
 /* ---- Footer ---- */
 .site-footer__text { color: rgba(255, 255, 255, 0.8); }
 .site-footer__bottom { color: rgba(255, 255, 255, 0.65); }
+/* ---- Fijnslijpen van de groene banden ---- */
+
+/* 70+ landen: lagere band, cijfers in het midden */
+.stats { padding: 1.1rem 0; }
+.stats__inner { justify-content: center; gap: 1rem 4rem; }
+.stat__value { font-size: 1.9rem; }
+.stat__label { font-size: 0.9rem; }
+
+/* Zoek je avontuur: kleinere knopjes die netjes in het midden staan */
+.section--dark .chips { justify-content: center; gap: 0.6rem; }
+.section--dark .chip { padding: 0.4rem 0.9rem; font-size: 0.85rem; }
