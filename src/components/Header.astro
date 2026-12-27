@@ -18,9 +18,10 @@ const dropdownThemes = themes.filter((t) => t.slug !== REISGIDSEN_SLUG);
 //
 // MAX_RIJEN: zodra een werelddeel meer landen heeft dan dit getal, loopt de lijst
 // door in een tweede kolom ónder hetzelfde kopje (de tweede kolom begint op de hoogte
-// van het eerste land). Zo past het menu altijd in beeld zonder scrollbalk.
-// Wil je dat het eerder doorloopt, zet het getal lager (bijv. 12). Dan zie je het meteen.
-const MAX_RIJEN = 20;
+// van het eerste land). Zo past het menu in beeld zonder scrollbalk.
+// Op een gewoon laptopscherm passen ongeveer 17 landen onder elkaar. Zie je toch een
+// scrollbalk in het menu? Zet dit getal dan lager (bijv. 14).
+const MAX_RIJEN = 17;
 
 function indeling(region) {
   const aantal = region.countries.length;
@@ -48,9 +49,8 @@ function verdeelInKolommen(regions, aantalKolommen) {
 }
 const aantalKolommen = Math.min(6, Math.max(regions.length, 1));
 const megaKolommen = verdeelInKolommen(regions, aantalKolommen);
-// Totale breedte in "kolommen": bij veel kolommen worden ze iets smaller
+// Totale breedte in lijstkolommen: de breedte van elke kolom past zich hierop aan (zie global.css)
 const totaalKolommen = megaKolommen.reduce((som, k) => som + k.kolommen, 0);
-const dichtheid = totaalKolommen > 8 ? 'drop--zeer-dicht' : totaalKolommen > 6 ? 'drop--dicht' : '';
 ---
 
 <header
@@ -70,7 +70,7 @@ const dichtheid = totaalKolommen > 8 ? 'drop--zeer-dicht' : totaalKolommen > 6 ?
           Bestemmingen
           <svg class="chevron" viewBox="0 0 12 8" width="10" height="7" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <div class:list={['drop', 'drop--wide', dichtheid]}>
+        <div class="drop drop--wide" style={`--units:${totaalKolommen}`}>
           <div class="drop__inner">
             {regions.length === 0 && <p class="drop__empty">Binnenkort meer bestemmingen.</p>}
             {megaKolommen.map((kolom) => (
