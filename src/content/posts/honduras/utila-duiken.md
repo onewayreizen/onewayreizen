@@ -5,7 +5,7 @@ country: Honduras
 destination: Utila
 description: ""
 date: 2026-11-24
-image: /images/honduras-header.jpg
+image: /images/honduras/duiken-1.jpg
 themes: [Duiken]
 ---
 
